@@ -1,2 +1,14 @@
 # KitchenMath
-A smart ingredient calculator for scaling recipes and calculating ingredient proportions.
+
+Ingredient calculator and recipe scaling app.
+
+## About
+
+An application for calculating
+ingredient proportions and scaling recipes.
+
+## Technologies
+
+- HTML
+- CSS
+- JavaScript
